@@ -1,16 +1,14 @@
 
-## Version-specific source branches
+## Downloads and compatibility
 
-- **Modern Paper 1.21.11 and newer:** [main](https://github.com/FiveSOCE/Mira-Trades/tree/main) (existing implementation, retained unchanged).
-- **Legacy Paper 1.18.2 / Java 17:** [compat/1.18.2](https://github.com/FiveSOCE/Mira-Trades/tree/compat/1.18.2) (migration branch, with an automated compile check).
+| Server target | Java | Final JAR name | Download |
+| --- | --- | --- | --- |
+| **Paper 1.18.2** | 17 | Not published | [Check legacy build artifacts](https://github.com/FiveSOCE/Mira-Trades/actions) — no direct release JAR verified |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not published | [Check releases](https://github.com/FiveSOCE/Mira-Trades/releases) |
 
-**Important:** The legacy branch explicitly targets the Paper 1.18.2 API, but runtime support and working release downloads are **not yet verified**. Do not substitute the modern JAR for the legacy version. The build workflow must pass and 1.18.2 server testing must be completed before this can be marked a supported release.
+Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
 
-# MiraTrades
-
-Secure player-to-player trading for the Mira Paper server suite.
-
-MiraTrades supports escrowed item trading, Vault-backed money offers, dual confirmation, persistent trade-request preferences and recovery-safe cancellation handling.
+[Legacy source](https://github.com/FiveSOCE/Mira-Trades/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Trades) · [All releases](https://github.com/FiveSOCE/Mira-Trades/releases)
 
 ## Current Release
 
@@ -93,10 +91,9 @@ returns.yml  - emergency escrow-return queue
 
 Trade start, completion and cancellation are recorded through MiraCore's shared audit service.
 
-## Building
 
-```bash
-gradle clean build
-```
+## Dependencies and installation
 
-The output JAR is created in `build/libs/`.
+- **Required:** MiraCore, Vault; matching Paper version and Java runtime.
+- **Optional integrations:** None declared.
+- Back up plugin data, remove old JARs, and restart after installing the appropriate release.
