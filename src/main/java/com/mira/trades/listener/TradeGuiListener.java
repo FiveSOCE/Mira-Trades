@@ -189,7 +189,7 @@ public final class TradeGuiListener implements Listener {
     private ItemStack named(Material material, String name) {
         ItemStack item = new ItemStack(material);
         ItemMeta meta = item.getItemMeta();
-        meta.customName(Component.text(name));
+        meta.displayName(Component.text(name));
         item.setItemMeta(meta);
         return item;
     }
