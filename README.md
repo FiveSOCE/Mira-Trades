@@ -1,3 +1,8 @@
+# MiraTrades
+
+Secure escrowed player-to-player item and Vault-money trading for the Mira suite.
+
+The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
 
 ## Downloads and compatibility
 
