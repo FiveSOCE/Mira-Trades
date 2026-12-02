@@ -1,9 +1,10 @@
-name: MiraTrades
+name: ValkyriaTrades
+provides: [MiraTrades]
 version: ${version}
-main: com.mira.trades.MiraTradesPlugin
+main: com.valkyria.trades.ValkyriaTradesPlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Secure escrowed player-to-player item and Vault-money trading for the Mira suite.
+description: Secure escrowed player-to-player item and Vault-money trading for the Valkyria suite.
 depend: [MiraCore, Vault]
 
 commands:
@@ -16,3 +17,8 @@ permissions:
   miratrades.use:
     description: Allows normal MiraTrades use.
     default: true
+
+  valkyriatrades.use:
+    default: false
+    children:
+      miratrades.use: true

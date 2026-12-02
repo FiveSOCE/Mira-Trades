@@ -1,4 +1,4 @@
-# MiraTrades
+# ValkyriaTrades
 
 Secure escrowed player-to-player item and Vault-money trading for the Mira suite.
 
@@ -6,14 +6,14 @@ Secure escrowed player-to-player item and Vault-money trading for the Mira suite
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraTrades_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Trades/releases/download/dev-1.18.2/MiraTrades_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Trades/releases) |
+| **Paper 1.18.2** | 17 | `MiraTrades_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Trades/releases/download/dev-1.18.2/MiraTrades_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaTrades_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Trades/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Trades/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Trades) · [All releases](https://github.com/FiveSOCE/Mira-Trades/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Trades/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Trades) · [All releases](https://github.com/FiveSOCE/Valkyria-Trades/releases)
 
 ## Requirements
 
@@ -96,3 +96,7 @@ Trade start, completion and cancellation are recorded through MiraCore's shared 
 - **Required:** MiraCore, Vault; matching Paper version and Java runtime.
 - **Optional integrations:** None declared.
 - Back up plugin data, remove old JARs, and restart after installing the appropriate release.
+
+## Modern installation
+
+Fresh Valkyria data directory; no automatic legacy data import. Legacy Java integration contracts and permission nodes remain available during the coordinated rebrand. Never install both plugin JARs.

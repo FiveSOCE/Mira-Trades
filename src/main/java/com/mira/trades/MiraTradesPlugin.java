@@ -19,7 +19,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class MiraTradesPlugin extends JavaPlugin implements TabExecutor {
+public class MiraTradesPlugin extends JavaPlugin implements TabExecutor {
     private MiraCore core;
     private Economy economy;
     private TradeService trades;
@@ -49,7 +49,7 @@ public final class MiraTradesPlugin extends JavaPlugin implements TabExecutor {
         core.modules().register(this, "MiraTrades");
         core.modules().setHealth(this, ModuleHealth.HEALTHY,
                 "Secure escrow item trading, Vault money offers and request privacy controls ready");
-        getLogger().info("MiraTrades v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("ValkyriaTrades v" + getPluginMeta().getVersion() + " enabled.");
     }
 
     @Override
