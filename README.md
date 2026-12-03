@@ -7,9 +7,9 @@ Secure escrowed player-to-player item and Vault-money trading for the Mira suite
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraTrades_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Trades/releases/download/dev-1.18.2/MiraTrades_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaTrades_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Trades/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaTrades_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Trades/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaTrades_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46888493286](https://github.com/FiveSOCE/Valkyria-Trades/actions/runs/46888493286)), source `03a1b1a451d9c17d0b2c94bf5e8f7604bdc48057`. Published JAR SHA-256: `43dd57665d614419c011781e3d4e648daa22b31a9572c8af6c7364dda2fa38f8`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
